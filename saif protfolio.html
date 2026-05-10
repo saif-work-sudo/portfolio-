@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Saif | AI Workflow Engineer</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400;1,700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-mustard: #e9b924; 
+            --bg-cream: #f5f0e1;
+            --text-main: #1a1a1a;
+            --transition-smooth: all 0.8s cubic-bezier(0.7, 0, 0.3, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-mustard);
+            color: var(--text-main);
+            overflow-x: hidden;
+            transition: background-color 0.6s ease;
+        }
+
+        /* Fixed corner navigation */
+        header {
+            position: fixed;
+            width: 100%;
+            height: 100vh;
+            padding: 30px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            pointer-events: none;
+            z-index: 100;
+            text-transform: uppercase;
+            font-size: 11px;
+            letter-spacing: 2px;
+        }
+
+        header a, .logo {
+            pointer-events: auto;
+            text-decoration: none;
+            color: inherit;
+            font-weight: 600;
+            transition: opacity 0.3s;
+        }
+
+        header a:hover { opacity: 0.5; }
+
+        /* Hero Section - Mustard */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            padding: 20px;
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(60px, 18vw, 220px);
+            line-height: 0.85;
+            margin-bottom: 30px;
+            letter-spacing: -2px;
+        }
+
+        .hero-title span {
+            font-style: italic;
+            font-weight: 400;
+        }
+
+        .hero-description {
+            max-width: 500px;
+            font-size: 13px;
+            text-transform: uppercase;
+            line-height: 1.8;
+            letter-spacing: 1px;
+        }
+
+        /* About Section - Cream Transition */
+        .content-section {
+            min-height: 100vh;
+            background-color: var(--bg-cream);
+            padding: 120px 10%;
+            position: relative;
+            z-index: 10;
+        }
+
+        .section-index {
+            font-size: 12px;
+            display: block;
+            margin-bottom: 40px;
+            font-weight: 600;
+        }
+
+        .large-statement {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(30px, 6vw, 75px);
+            line-height: 1.1;
+            margin-bottom: 80px;
+            max-width: 1100px;
+        }
+
+        .large-statement i {
+            font-weight: 400;
+        }
+
+        /* Skills Grid - Simplified Editorial Style */
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 60px;
+            border-top: 1px solid rgba(0,0,0,0.1);
+            padding-top: 60px;
+        }
+
+        .grid-item h3 {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            opacity: 0.6;
+        }
+
+        .grid-item p {
+            font-size: 20px;
+            font-weight: 400;
+        }
+
+        /* Contact Section */
+        .contact-footer {
+            height: 80vh;
+            background-color: var(--bg-cream);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border-top: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .contact-link {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(40px, 10vw, 120px);
+            text-decoration: none;
+            color: var(--text-main);
+            transition: var(--transition-smooth);
+        }
+
+        .contact-link:hover {
+            font-style: italic;
+            transform: scale(1.05);
+        }
+
+        /* Floating Kinetic Elements (Decorative) */
+        .floating-art {
+            position: absolute;
+            font-size: 40px;
+            opacity: 0.4;
+            pointer-events: none;
+            z-index: 1;
+            animation: drift 15s infinite linear;
+        }
+
+        @keyframes drift {
+            from { transform: translate(0,0) rotate(0deg); }
+            to { transform: translate(100px, -100px) rotate(360deg); }
+        }
+
+        footer {
+            padding: 40px;
+            background: var(--bg-cream);
+            text-align: center;
+            font-size: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            opacity: 0.5;
+        }
+
+        @media (max-width: 768px) {
+            header { padding: 20px; }
+            .hero-title { font-size: 80px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">SAIF.WORK</div>
+    <nav style="pointer-events: auto;">
+        <a href="#about">About</a> &nbsp; / &nbsp; 
+        <a href="#skills">Skills</a> &nbsp; / &nbsp; 
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="floating-art" style="top:20%; left:10%;">✧</div>
+    <div class="floating-art" style="bottom:20%; right:15%; animation-delay: -5s;">✽</div>
+    
+    <h1 class="hero-title">Saif<span>.</span></h1>
+    <p class="hero-description">
+        AI Workflow Engineer <br> 
+        & Visual Designer based in the digital frontier.
+    </p>
+</section>
+
+<section class="content-section" id="about">
+    <span class="section-index">(01) — About Me</span>
+    <h2 class="large-statement">
+        I build <i>autonomous</i> digital experiences where high-end design meets <b>intelligent</b> engineering.
+    </h2>
+
+    <div class="editorial-grid" id="skills">
+        <div class="grid-item">
+            <h3>Specialty</h3>
+            <p>AI Workflow Engineering</p>
+        </div>
+        <div class="grid-item">
+            <h3>Focus</h3>
+            <p>Interactive UI/UX</p>
+        </div>
+        <div class="grid-item">
+            <h3>Stack</h3>
+            <p>Automation & Frontend</p>
+        </div>
+        <div class="grid-item">
+            <h3>Philosophy</h3>
+            <p>Clean, Kinetic, Modern</p>
+        </div>
+    </div>
+</section>
+
+<!-- Updated Contact Section -->
+<section class="contact-footer" id="contact">
+    <span class="section-index" style="margin-bottom: 10px;">Get in touch</span>
+    
+    <a href="mailto:s.work.email2000@gmail.com" class="contact-link">Hello<span>.</span></a>
+    
+    <div style="margin-top: 30px; text-align: center;">
+        <p style="font-size: 14px; letter-spacing: 1px; margin-bottom: 15px;">s.work.email2000@gmail.com</p>
+        
+        <div style="display: flex; gap: 20px; justify-content: center; letter-spacing: 2px; font-size: 11px; font-weight: 600;">
+            <a href="https://github.com/saif-work-sudo" target="_blank" style="text-decoration: none; color: inherit; border-bottom: 1px solid rgba(0,0,0,0.2);">GITHUB</a>
+            <a href="#" style="text-decoration: none; color: inherit; border-bottom: 1px solid rgba(0,0,0,0.2);">LINKEDIN</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 SAIF.WORK — CURATED FOR THE FUTURE
+</footer>
+
+<script>
+    // Simple intersection observer to change background colors on scroll
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                // Determine color based on section ID
+                if (entry.target.id === 'about' || entry.target.id === 'contact') {
+                    document.body.style.backgroundColor = '#f5f0e1'; // Cream
+                } else {
+                    document.body.style.backgroundColor = '#e9b924'; // Mustard
+                }
+            }
+        });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('section').forEach(section => observer.observe(section));
+</script>
+
+</body>
+</html>
